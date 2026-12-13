@@ -3,9 +3,9 @@ import InkRidges from '@/components/ui/ink-ridges'
 import RidgelineDitherFooter from '@/components/ui/ridgeline-dither-footer'
 
 const SETUP_URL =
-  'https://github.com/vishwamharitwal/autoaccount-site/releases/download/v3.1.4/AutoAccountAI-Setup-3.1.4.exe'
+  'https://github.com/vishwamharitwal/autoaccount-site/releases/download/v3.1.5/AutoAccountAI-Setup-3.1.5.exe'
 const RELEASES_URL =
-  'https://github.com/vishwamharitwal/autoaccount-site/releases/tag/v3.1.4'
+  'https://github.com/vishwamharitwal/autoaccount-site/releases/tag/v3.1.5'
 
 /** AutoAccount cream / ink / vermilion — matches site brand */
 const FOOTER_PALETTE = {
@@ -253,7 +253,7 @@ export default function App() {
             title: 'Product',
             links: [
               { label: 'How it works', href: '#how' },
-              { label: 'Download', href: '#download', badge: '3.1.4' },
+              { label: 'Download', href: '#download', badge: '3.1.5' },
               { label: 'Install guide', href: '#install' },
             ],
           },
